@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日前沿知识内参 · 2026-12-13-issue3</title>
+<style>
+  body { margin:0; padding:18px; background:#FAF8F5; color:#1A2421; font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.65; }
+  .wrap { max-width:760px; margin:0 auto; }
+  .masthead { background:linear-gradient(135deg,#14362B,#1E4D3E); color:#FAF8F5; padding:24px 22px; border-radius:14px; border:1px solid rgba(197,160,89,.5); margin-bottom:20px; }
+  .masthead .kicker { color:#C5A059; font-size:12px; letter-spacing:1.5px; font-weight:700; }
+  .masthead h1 { margin:6px 0 4px; font-size:22px; }
+  .masthead .sub { color:#E2DAC8; font-size:13px; }
+  .case-card { background:#FFF; border:1px solid #E3DDD2; border-radius:14px; padding:20px; margin-bottom:20px; box-shadow:0 4px 16px rgba(20,54,43,.04); }
+  .meta-row { display:flex; align-items:center; gap:10px; margin-bottom:8px; }
+  .no { font-weight:800; color:#C5A059; font-size:13px; }
+  .win { background:#FBF6E8; color:#7A5C1B; border:1px solid #E5D3A3; padding:2px 10px; border-radius:999px; font-size:12px; font-weight:600; }
+  h2 { margin:4px 0 14px; font-size:20px; color:#14362B; line-height:1.35; }
+  .fact-box { background:#F7F5F0; border-left:4px solid #C5A059; padding:12px 14px; border-radius:6px; font-size:14px; margin-bottom:14px; }
+  .grid-3 { display:grid; grid-template-columns:1fr; gap:10px; margin-bottom:14px; }
+  .emerald-box { background:#14362B; color:#FAF8F5; padding:14px; border-radius:10px; border-top:3px solid #C5A059; }
+  .ivory-box { background:#FBF9F4; border:1px solid #DFD6C3; padding:14px; border-radius:10px; }
+  .dash-box { background:#F5F7F6; border:1px dashed #B5C2BC; padding:14px; border-radius:10px; }
+  .biz-box { background:#F4F8F6; border:1px solid #C8DDD4; padding:14px; border-radius:10px; margin-bottom:14px; }
+  .box-lbl { font-size:12px; font-weight:700; color:#C5A059; margin-bottom:6px; }
+  .ivory-box .box-lbl, .dash-box .box-lbl, .biz-box .box-lbl { color:#14362B; }
+  p { margin:0; font-size:14px; }
+  .socratic { margin-top:10px; padding-top:10px; border-top:1px dashed #C8DDD4; font-size:13px; color:#14362B; }
+  .foot-row { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; font-size:12px; }
+  .tag { display:inline-block; background:#F2EFE9; color:#14362B; padding:2px 8px; border-radius:999px; margin-right:6px; }
+  a { color:#14362B; font-weight:700; text-decoration:none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="masthead">
+    <div class="kicker">DAILY FRONTIER INTELLIGENCE · 智库专刊</div>
+    <h1>每日前沿知识内参 · 2026-12-13-issue3</h1>
+    <div class="sub">专题方向：AI商业变现与前沿算力 ｜ 遵循《鉴真师》V1.1 事实与推断物理隔离</div>
+  </header>
+  
+        <article class="case-card">
+          <div class="meta-row">
+            <span class="no">NO. 01</span>
+            <span class="win">[今日立即可用]</span>
+          </div>
+          <h2>Step 5 API价格与上下文缓存机制解析</h2>
+          <div class="fact-box">【FACT】Together AI于2026-12-05发布StepFun Step 5 API说明。每100万输入token 1.00美元，缓存输入0.10美元，输出2.70美元。实测追问中约52次有95%输入token从缓存读取；另一测试用894,064输入token返回事实仅用0.8942美元，每任务输出token少53%。原文未披露其他量化数据。<br>推断：结合专题【AI商业变现与前沿算力】剖析其背后的商业逻辑：超低成本的输入缓存极大地压低了大上下文交互的边际成本，为高频次、长文本的自动化生成提供了高毛利基础。</div>
+          <div class="grid-3">
+            <div class="emerald-box"><div class="box-lbl">反共识认知锚点</div><p>长文本交互不等于高成本，通过精细化缓存策略可将API边际成本压缩至趋近于零。</p></div>
+            <div class="ivory-box"><div class="box-lbl">第一性原理 · 大白话拆解</div><p>把重复输入的静态资产进行云端缓存，直接剥离了每次请求的冗余计算成本。</p></div>
+            <div class="dash-box"><div class="box-lbl">能力边界与失效条件</div><p>适用API调用场景，强依赖高比例的重复前置Prompt，未披露复杂并发下的缓存命中率。</p></div>
+          </div>
+          <div class="biz-box">
+            <div class="box-lbl">业务映射 · 商业数字画报自动生产交付</div>
+            <p>在画报批量生成流水线中启用大上下文缓存，将排版规范与模板提示词进行云端缓存以降低90%输入开销。</p>
+            <div class="socratic"><strong>苏格拉底实战追问：</strong>当多用户并发请求导致缓存失效时，如何保证成本模型不崩塌？</div>
+          </div>
+          <div class="foot-row">
+            <div><span class='tag'>大模型API</span><span class='tag'>成本优化</span></div>
+            <a href="https://www.together.ai/blog/step-5-api" target="_blank" rel="noopener">查看一手信源（Grokbot / Together AI）→</a>
+          </div>
+        </article>
+        
+        <article class="case-card">
+          <div class="meta-row">
+            <span class="no">NO. 02</span>
+            <span class="win">[未来6个月布局]</span>
+          </div>
+          <h2>Open山水多模态图层扩展与轻量三维化</h2>
+          <div class="fact-box">【FACT】2026-12-11，Flowith的Derek Nee发布OpenShanshui。结合GPT-6.3 Astra与Nano Banana 3，用Nano Banana 3画17座山，代码扩展为570座三维山峰，Blender沿10公里路线路径追踪。制成26秒、2.39:1宽银幕的《墨落成山》网页。说明称Flowith积分不到45美元。原文未披露更具体的量化数据。<br>推断：结合专题【AI商业变现与前沿算力】剖析其背后的商业逻辑：通过‘轻量AI画图+程序化代码扩充+三维实时渲染’彻底绕过了高昂的视频生成模型算力，实现了低成本、高互动性的数字空间交付。</div>
+          <div class="grid-3">
+            <div class="emerald-box"><div class="box-lbl">反共识认知锚点</div><p>做视觉沉浸内容不一定要烧钱训练视频大模型，图层拆解加程序化空间扩展更具性价比。</p></div>
+            <div class="ivory-box"><div class="box-lbl">第一性原理 · 大白话拆解</div><p>用确定性的程序逻辑去放大非确定性的AI单点产出，以极低算力杠杆撬动高维视觉体验。</p></div>
+            <div class="dash-box"><div class="box-lbl">能力边界与失效条件</div><p>依赖定制化的图层拆解与代码扩展能力，未披露自动化管线的通用迁移成本。</p></div>
+          </div>
+          <div class="biz-box">
+            <div class="box-lbl">业务映射 · 文旅研学专题策划</div>
+            <p>将文旅研学图文资料通过图层拆解与程序化三维扩展，快速低成本包装成网页端可交互的沉浸式数字展馆。</p>
+            <div class="socratic"><strong>苏格拉底实战追问：</strong>这种非标的代码扩展方案能否通过标准化低代码流水线进行大规模复制？</div>
+          </div>
+          <div class="foot-row">
+            <div><span class='tag'>三维渲染</span><span class='tag'>文旅研学</span></div>
+            <a href="https://github.com/flowith-ai/OpenShanshui" target="_blank" rel="noopener">查看一手信源（Grokbot / X @DerekNee）→</a>
+          </div>
+        </article>
+        
+</div>
+</body>
+</html>
